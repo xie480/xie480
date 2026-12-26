@@ -14,44 +14,8 @@
   <img src="https://count.getloli.com/@Yilena-INFO?theme=rule34&amp;padding=1&amp;offset=0&amp;align=top&amp;scale=1.0&amp;pixelated=1&amp;darkmode=auto&amp;num=3194927054" alt="计数器" width="100%" />
 </p>
 
-<br />
-
-<h2 align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ui/section-insights.svg" />
-    <img src="./assets/ui/section-insights.gif" alt="観測" width="900" height="108" />
-  </picture>
-</h2>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/stats/profile-mobile.svg" />
-    <img src="./assets/stats/profile-details.svg" alt="Yilena 的 GitHub 贡献趋势、公开仓库和账号概览" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="./assets/stats/streak.svg" alt="GitHub 累计贡献、当前连续贡献天数与最长连续贡献天数" width="650" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/stats/grid-mobile.svg" />
-    <img src="./assets/stats/grid.svg" alt="GitHub 仓库语言分布、提交语言分布、Stars/Commits/PRs/Issues 统计，以及北京时间提交时段分布" width="100%" />
-  </picture>
-</p>
-
 <!-- METRICS:START -->
 <!-- METRICS:END -->
-
-<br />
-
-<h2 align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ui/section-activity.svg" />
-    <img src="./assets/ui/section-activity.gif" alt="足跡" width="900" height="108" />
-  </picture>
-</h2>
 
 <p align="center"><br />
   Contributions from GitHub, Gitee & GitCode<br />
@@ -64,10 +28,6 @@
 </p>
 
 <br />
-
-<p align="center">
-  <img src="./assets/ui/signoff.svg" alt="桜のように、散っても美しく。また、次のコミットで。" width="700" />
-</p>
 
 <p align="center">
   <img src="./assets/sakura-river.gif" alt="猫" width="100%" />
