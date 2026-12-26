@@ -27,10 +27,10 @@
 
 ### Web Applications
 
-- **[Java-project-InformationManagementSystem](https://github.com/xie480/Java-project-InformationManagementSystem)**：Java 学员、班级与系统信息管理
 - **[Yilena-video-web](https://github.com/xie480/Yilena-video-web)**：仿 B 站的视频社区与内容管理平台
 - **[MyOneCoupon](https://github.com/xie480/MyOneCoupon)**：高并发分布式优惠券平台
 - **[MyShortLink](https://github.com/xie480/MyShortLink)**：分布式短链接与访问统计系统
+- **[Java-project-InformationManagementSystem](https://github.com/xie480/Java-project-InformationManagementSystem)**：Java 学员、班级与系统信息管理
 - **[gz-high-school-admission-simulator](https://github.com/xie480/gz-high-school-admission-simulator)**：广州中考公办高中录取模拟
 
 ### Desktop & Mobile Apps
@@ -50,13 +50,13 @@
 - **[bagu-drill](https://github.com/xie480/bagu-drill)**：面向中文技术面试的八股陪练
 - **[Codex-Memory-Sync](https://github.com/xie480/Codex-Memory-Sync)**：Codex、ChatGPT、Dots 记忆增量持久化
 
-### Blogs & Themes
+### Blogs
 
-- **[astro-koharu](https://github.com/xie480/astro-koharu)**：Astro 二次元个人博客主题 · 二次开发版本
+- **[astro-koharu](https://github.com/xie480/astro-koharu)**：二开博客网站框架
 
 ### Others
 
-- **[Yilena-cpp-Tetris](https://github.com/xie480/Yilena-cpp-Tetris)**：C++ 俄罗斯方块课程项目
+- **[Yilena-cpp-Tetris](https://github.com/xie480/Yilena-cpp-Tetris)**：C++ 俄罗斯方块小游戏
 
 <!-- PROJECTS:END -->
 
