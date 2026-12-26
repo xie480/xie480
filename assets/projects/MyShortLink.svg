@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="88" viewBox="0 0 420 88" role="img" aria-labelledby="title desc">
+  <title id="title">MyShortLink</title>
+  <desc id="desc">分布式短链接与访问统计系统</desc>
+  <style>
+    .card{fill:#F6F2F0;stroke:#D8BFC4}
+    .title{fill:#30252E}
+    .desc{fill:#685763}
+    .mark{fill:#F0DFE4;stroke:#E3C9D1}
+    .icon{fill:none;stroke:#985168;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .icon-fill{fill:#F0DFE4}
+    .accent{stroke:#B9778B}
+    @media(prefers-color-scheme:dark){
+      .card{fill:#24212B;stroke:#68515F}
+      .title{fill:#F8EDF2}
+      .desc{fill:#CDBBC7}
+      .mark{fill:#392B38;stroke:#654857}
+      .icon{stroke:#E2A9BC}
+      .icon-fill{fill:#392B38}
+      .accent{stroke:#C6869B}
+    }
+  </style>
+  <rect class="card" x="3.5" y="3.5" width="413" height="81" rx="12" stroke-width="1.4"/>
+  <path class="accent" d="M15 13H49" stroke-width="2" stroke-linecap="round"/>
+  <rect class="mark" x="14" y="25" width="36" height="42" rx="8"/>
+  <g class="icon" transform="translate(20 34)"><rect x="2.5" y="4" width="19" height="16" rx="2.4"/><path d="M2.5 9H21.5M6.1 6.6h.1m3.1 0h.1M8 14l2.4 2.4L8 18.8M13 18h4"/></g>
+  <text class="title" x="63" y="34" font-size="16" font-weight="600" font-family="Georgia, 'Segoe UI', 'Microsoft YaHei', sans-serif">MyShortLink</text>
+  <text class="desc" x="63" y="57" font-size="13" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', sans-serif">分布式短链接与访问统计系统</text>
+  <path class="icon" d="M391 22h11v11m0-11-11 11" stroke-width="1.5"/>
+</svg>
