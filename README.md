@@ -45,6 +45,7 @@
 ### Tools
 
 - **[MemGuardian.Next](https://github.com/xie480/MemGuardian.Next)**：Windows 内存诊断与自适应回收工具，综合分析可用内存、系统 Commit 和分页活动，提供 WPF 可视化工作台与受控的 Working Set 回收。
+- **[Storage-Guardian](https://github.com/xie480/Storage-Guardian)**：面向 Windows 开发者与 AI Coding Agent 的智能存储管理工具，基于 NTFS USN 增量扫描和历史快照定位空间异常，支持垃圾识别、Git Worktree 管理、模型引用检查以及带持久化白名单与用户审批的安全清理。
 - **[MultiSourceSnake](https://github.com/xie480/MultiSourceSnake)**：将 GitHub、Gitee 等平台的贡献记录汇总为动态贪吃蛇动画，用于展示跨代码托管平台的开发活动与提交轨迹。
 - **[Codex_Review_Hook](https://github.com/xie480/Codex_Review_Hook)**：面向 Codex 的任务级代码审查插件，利用生命周期 Hook 保存任务前后的 Git 快照，并对复杂或高风险变更启动独立的只读审查。
 
