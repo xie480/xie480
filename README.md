@@ -40,7 +40,7 @@
 
 ### Mini Programs
 
-- **[Qingkuai](./doc/qingkuai.md)**：面向广州大学师生的日常工具类微信小程序，提供校园生活便捷服务，日 PV 稳定在 8,000+。微信小程序分享码：`#小程序://庆KEY校园/JdLYmGJrJCClMTs`。
+- **[Qingkuai](./doc/qingkuai.md)**：面向广州大学师生的日常工具类微信小程序，提供校园生活便捷服务，日 PV 稳定在 8,000+。
 
 ### Tools
 
