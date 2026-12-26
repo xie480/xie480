@@ -4,14 +4,6 @@
     "icon": "agent",
     "projects": [
       [
-        "Kspark",
-        "面向 K12 教育场景的 AI 教学与创作平台，以多模态 Agent 为智能底座，覆盖 AI 编程、创意创作、课程学习与作业评估。我负责平台从 0 到 1 的约 80% 核心模块开发。",
-        {
-          "url": "https://staging-youth.gevoo.cn/",
-          "suffix": "（实习项目）"
-        }
-      ],
-      [
         "Luna-AI",
         "本地优先的陪伴型 AI 桌面助理，融合长期记忆、多模型对话与工具调用，能够规划复杂任务，并在执行出现偏差时局部重规划。"
       ],
@@ -26,6 +18,14 @@
       [
         "Velora",
         "本地单人叙事创作工作台，通过七阶段创作 Workflow 和版本化 Game Blueprint 管理人物、世界观、大纲与分支剧情。"
+      ],
+      [
+        "Kspark",
+        "面向 K12 教育场景的 AI 教学与创作平台，以多模态 Agent 为智能底座，覆盖 AI 编程、创意创作、课程学习与作业评估。我负责了平台从 0 到 1 的约 80% 核心模块开发。",
+        {
+          "url": "https://staging-youth.gevoo.cn/",
+          "suffix": "（Internship）"
+        }
       ]
     ]
   },
@@ -73,8 +73,8 @@
         "Qingkuai",
         "面向广州大学师生的日常工具类微信小程序，提供校园生活便捷服务，日 PV 稳定在 8,000+。",
         {
-          "suffix": "（庆KEY校园）",
-          "share_code": "#小程序://庆KEY校园/JdLYmGJrJCClMTs"
+          "share_code": "#小程序://庆KEY校园/JdLYmGJrJCClMTs",
+          "url": "./doc/qingkuai.md"
         }
       ]
     ]
