@@ -1,4 +1,4 @@
-"""Render self-contained, clickable profile project cards from the public catalog."""
+"""Render the profile project list from the public catalog; optional legacy SVG cards."""
 from __future__ import annotations
 
 import argparse
@@ -71,6 +71,7 @@ def render(name, description, icon):
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--check",action="store_true")
+    parser.add_argument("--cards",action="store_true",help="use the optional legacy SVG card display")
     args=parser.parse_args()
     categories=json.loads(CATALOG.read_text(encoding="utf-8"))
     entries={}
@@ -79,16 +80,18 @@ def main():
         title=category["title"]
         sections.append(f"### {title}")
         links=[]
+        bullets=[]
         for name,desc in category["projects"]:
             path=card_name(name)
             if path in entries:raise ValueError("Duplicate repository")
             rendered=render(name,desc,category["icon"])
             ElementTree.fromstring(rendered)
             entries[path]=rendered
+            bullets.append(f"- **[{name}](https://github.com/{OWNER}/{name})**：{desc}")
             links.append(f'  <a href="https://github.com/{OWNER}/{name}"><img src="./assets/projects/{path}" width="400" alt="{escape(name)}：{escape(desc)}" /></a>')
         # Each linked image remains independently clickable. Natural wrapping makes the cards single-column on narrow screens.
-        sections.append('<p align="left">\n'+"\n".join(links)+'\n</p>')
-    if len(entries)!=22:raise ValueError("Expected the selected 22 public repositories")
+        sections.append('<p align="left">\n'+"\n".join(links)+'\n</p>' if args.cards else "\n".join(bullets))
+    if not entries:raise ValueError("Empty repository catalog")
     block=START+"\n\n"+"\n\n".join(sections)+"\n\n"+END
     original=README.read_text(encoding="utf-8")
     if START in original or END in original:
@@ -102,14 +105,15 @@ def main():
         updated=original.replace(marker,block+"\n\n<br />\n\n"+marker,1)
     if args.check:
         assert original==updated,"README showcase is stale"
-        assert {p.name for p in ASSETS.glob("*.svg")}==set(entries),"Card catalog mismatch"
-        for name,content in entries.items():
-            assert (ASSETS/name).read_text(encoding="utf-8")==content,name
-        print("22 rendered cards, README and catalog consistent")
+        if args.cards:
+            for name,content in entries.items():
+                assert (ASSETS/name).read_text(encoding="utf-8")==content,name
+        print(f"{len(entries)} project entries, README and catalog consistent")
         return
-    for name,content in entries.items():
-        (ASSETS/name).write_text(content,encoding="utf-8",newline="\n")
+    if args.cards:
+        for name,content in entries.items():
+            (ASSETS/name).write_text(content,encoding="utf-8",newline="\n")
     README.write_text(updated,encoding="utf-8",newline="\n")
-    print("Rendered 22 project cards")
+    print(f"Rendered {len(entries)} project entries")
 
 if __name__=="__main__":main()
