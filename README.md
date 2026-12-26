@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/yilena-cover.png" alt="Yilena — 月白樱粉的封面，黑发角色、樱花与飘落的羽毛。" width="100%" />
+  <img src="./assets/yilena-cover.png" alt="封面" width="100%" />
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 <br />
 
 <p align="center">
-  <img src="https://count.getloli.com/@Yilena-INFO?theme=rule34&amp;padding=1&amp;offset=0&amp;align=top&amp;scale=1.0&amp;pixelated=1&amp;darkmode=auto&amp;num=3194927054" alt="Yilena 二次元计数器" width="100%" />
+  <img src="https://count.getloli.com/@Yilena-INFO?theme=rule34&amp;padding=1&amp;offset=0&amp;align=top&amp;scale=1.0&amp;pixelated=1&amp;darkmode=auto&amp;num=3194927054" alt="计数器" width="100%" />
 </p>
 
 <br />
@@ -19,7 +19,7 @@
 <h2 align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ui/section-insights.svg" />
-    <img src="./assets/ui/section-insights.gif" alt="観測 · Insights — 樱花花瓣轻轻浮动的统计章节标题" width="900" height="108" />
+    <img src="./assets/ui/section-insights.gif" alt="観測" width="900" height="108" />
   </picture>
 </h2>
 
@@ -49,7 +49,7 @@
 <h2 align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/ui/section-activity.svg" />
-    <img src="./assets/ui/section-activity.gif" alt="足跡 · Activity — 樱花花瓣轻轻浮动的活动章节标题" width="900" height="108" />
+    <img src="./assets/ui/section-activity.gif" alt="足跡" width="900" height="108" />
   </picture>
 </h2>
 
@@ -70,7 +70,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/sakura-river.gif" alt="像素风樱花河岸：粉色花瓣、浅蓝色桥梁与河边的猫。" width="100%" />
+  <img src="./assets/sakura-river.gif" alt="猫" width="100%" />
 </p>
 
 <p align="center"><em>ねこは、ひと休み。 ฅ(=^ω^=)ฅ</em></p>
