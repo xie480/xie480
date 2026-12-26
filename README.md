@@ -20,11 +20,11 @@
 
 ### AI & Agent Applications
 
-- **[Kspark](https://staging-youth.gevoo.cn/)（实习项目）**：面向 K12 教育场景的 AI 教学与创作平台，以多模态 Agent 为智能底座，覆盖 AI 编程、创意创作、课程学习与作业评估。我负责平台从 0 到 1 的约 80% 核心模块开发。
 - **[Luna-AI](https://github.com/xie480/Luna-AI)**：本地优先的陪伴型 AI 桌面助理，融合长期记忆、多模型对话与工具调用，能够规划复杂任务，并在执行出现偏差时局部重规划。
 - **[HueLoom](https://github.com/xie480/HueLoom)**：面向 ComfyUI 的轻量化 AI 绘画工作台，支持提示词编辑、LoRA 组合、批量生图、作品筛选归档、热点题材探索及 B 站、小红书、抖音投稿交接。
 - **[Werewolf](https://github.com/xie480/Werewolf)**：基于 LangGraph、FastAPI 与 Vue 3 的实时多智能体狼人杀平台，让不同 AI 玩家在同一场游戏中进行推理与博弈。
 - **[Velora](https://github.com/xie480/Velora)**：本地单人叙事创作工作台，通过七阶段创作 Workflow 和版本化 Game Blueprint 管理人物、世界观、大纲与分支剧情。
+- **[Kspark](https://staging-youth.gevoo.cn/)（Internship）**：面向 K12 教育场景的 AI 教学与创作平台，以多模态 Agent 为智能底座，覆盖 AI 编程、创意创作、课程学习与作业评估。我负责了平台从 0 到 1 的约 80% 核心模块开发。
 
 ### Web Applications
 
@@ -40,7 +40,7 @@
 
 ### Mini Programs
 
-- **Qingkuai（庆KEY校园）**：面向广州大学师生的日常工具类微信小程序，提供校园生活便捷服务，日 PV 稳定在 8,000+。微信小程序分享码：`#小程序://庆KEY校园/JdLYmGJrJCClMTs`。
+- **Qingkuai**：面向广州大学师生的日常工具类微信小程序，提供校园生活便捷服务，日 PV 稳定在 8,000+。微信小程序分享码：`#小程序://庆KEY校园/JdLYmGJrJCClMTs`。
 
 ### Tools
 
