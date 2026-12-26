@@ -45,7 +45,6 @@
 ### Tools
 
 - **[MemGuardian.Next](https://github.com/xie480/MemGuardian.Next)**：Windows 内存诊断与自适应回收工具，综合分析可用内存、系统 Commit 和分页活动，提供 WPF 可视化工作台与受控的 Working Set 回收。
-- **[Storage-Guardian](https://github.com/xie480/Storage-Guardian)**：面向 Windows 开发者与 AI Coding Agent 的智能存储管理工具，基于 NTFS USN 增量扫描和历史快照定位空间异常，支持垃圾识别、Git Worktree 管理、模型引用检查以及带持久化白名单与用户审批的安全清理。
 - **[MultiSourceSnake](https://github.com/xie480/MultiSourceSnake)**：将 GitHub、Gitee 等平台的贡献记录汇总为动态贪吃蛇动画，用于展示跨代码托管平台的开发活动与提交轨迹。
 - **[Codex_Review_Hook](https://github.com/xie480/Codex_Review_Hook)**：面向 Codex 的任务级代码审查插件，利用生命周期 Hook 保存任务前后的 Git 快照，并对复杂或高风险变更启动独立的只读审查。
 
@@ -55,6 +54,7 @@
 - **[Frontend-Component-Research](https://github.com/xie480/Frontend-Component-Research)**：为 AI Coding Agent 提供跨组件库搜索与设计参考，帮助在实现前调研可复用组件、交互模式、动效及可访问性设计。
 - **[bagu-drill](https://github.com/xie480/bagu-drill)**：面向国内研发岗校招与社招的中文技术面试陪练 Skill，结合真实面经逐题提问、分析回答，并保存薄弱点与错题复练进度。
 - **[Codex-Memory-Sync](https://github.com/xie480/Codex-Memory-Sync)**：将 Codex 原始记忆增量备份至本机，并把 ChatGPT 与 Dots 的可访问记忆整理成结构化档案，支持按项目查询、导出与恢复预览。
+- **[Storage-Guardian](https://github.com/xie480/Storage-Guardian)**：面向 Windows 开发者与 AI Coding Agent 的智能存储管理工具，基于 NTFS USN 增量扫描和历史快照定位空间异常，支持垃圾识别、Git Worktree 管理、模型引用检查以及带持久化白名单与用户审批的安全清理。
 
 ### Blogs
 
