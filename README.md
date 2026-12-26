@@ -20,43 +20,43 @@
 
 ### AI & Agent Applications
 
-- **[Luna-AI](https://github.com/xie480/Luna-AI)**：本地优先的 AI 桌面助理 · 长期记忆与自主任务
-- **[HueLoom](https://github.com/xie480/HueLoom)**：绘序 · ComfyUI AI 创作工作台与题材探索
-- **[Werewolf](https://github.com/xie480/Werewolf)**：基于 LangGraph 的 AI 多智能体狼人杀
-- **[Velora](https://github.com/xie480/Velora)**：本地叙事创作与模型工作流管理
+- **[Luna-AI](https://github.com/xie480/Luna-AI)**：本地优先的陪伴型 AI 桌面助理，融合长期记忆、多模型对话与工具调用，能够规划复杂任务，并在执行出现偏差时局部重规划。
+- **[HueLoom](https://github.com/xie480/HueLoom)**：面向 ComfyUI 的轻量化 AI 绘画工作台，支持提示词编辑、LoRA 组合、批量生图、作品筛选归档、热点题材探索及 B 站、小红书、抖音投稿交接。
+- **[Werewolf](https://github.com/xie480/Werewolf)**：基于 LangGraph、FastAPI 与 Vue 3 的实时多智能体狼人杀平台，让不同 AI 玩家在同一场游戏中进行推理与博弈。
+- **[Velora](https://github.com/xie480/Velora)**：本地单人叙事创作工作台，通过七阶段创作 Workflow 和版本化 Game Blueprint 管理人物、世界观、大纲与分支剧情。
 
 ### Web Applications
 
-- **[Yilena-video-web](https://github.com/xie480/Yilena-video-web)**：仿 B 站的视频社区与内容管理平台
-- **[MyOneCoupon](https://github.com/xie480/MyOneCoupon)**：高并发分布式优惠券平台
-- **[MyShortLink](https://github.com/xie480/MyShortLink)**：分布式短链接与访问统计系统
-- **[Java-project-InformationManagementSystem](https://github.com/xie480/Java-project-InformationManagementSystem)**：Java 学员、班级与系统信息管理
-- **[gz-high-school-admission-simulator](https://github.com/xie480/gz-high-school-admission-simulator)**：广州中考公办高中录取模拟
+- **[Yilena-video-web](https://github.com/xie480/Yilena-video-web)**：以 B 站为参考开发的全栈视频社区，使用 Spring Boot 与 Vue 3，实现视频投稿、弹幕、评论、动态、私信以及后台审核管理。
+- **[MyOneCoupon](https://github.com/xie480/MyOneCoupon)**：采用 Spring Cloud 微服务架构的优惠券平台，涵盖优惠券创建、批量分发、领取、核销与结算等业务，关注高并发下的可靠性。
+- **[MyShortLink](https://github.com/xie480/MyShortLink)**：面向高并发场景的分布式短链接系统，提供短链生成、跳转、分组管理及访问统计，结合 Redis、消息队列和数据库分片处理业务。
+- **[Java-project-InformationManagementSystem](https://github.com/xie480/Java-project-InformationManagementSystem)**：一个基于 Java 的综合信息管理项目，包含学员、班级、教职工与部门管理，并实现权限控制、分页查询、数据统计和操作日志。
+- **[gz-high-school-admission-simulator](https://github.com/xie480/gz-high-school-admission-simulator)**：模拟广州中考公办高中录取流程的单机课堂项目，使用虚构样例展示考生、学校、志愿及录取结果，不接入真实报名系统。
 
 ### Desktop & Mobile Apps
 
-- **[Nyami](https://github.com/xie480/Nyami)**：B 站第三方纯音频播放器 · Android / Windows
+- **[Nyami](https://github.com/xie480/Nyami)**：专注 B 站音频内容的第三方播放器，提供音频播放、离线同步与 DSP 调音体验，支持 Android 和 Windows 桌面端。
 
 ### Tools
 
-- **[MemGuardian.Next](https://github.com/xie480/MemGuardian.Next)**：Windows 内存诊断与自适应回收
-- **[MultiSourceSnake](https://github.com/xie480/MultiSourceSnake)**：GitHub / Gitee 多源贡献动画
-- **[Codex_Review_Hook](https://github.com/xie480/Codex_Review_Hook)**：Codex 任务级自动代码审查插件
+- **[MemGuardian.Next](https://github.com/xie480/MemGuardian.Next)**：Windows 内存诊断与自适应回收工具，综合分析可用内存、系统 Commit 和分页活动，提供 WPF 可视化工作台与受控的 Working Set 回收。
+- **[MultiSourceSnake](https://github.com/xie480/MultiSourceSnake)**：将 GitHub、Gitee 等平台的贡献记录汇总为动态贪吃蛇动画，用于展示跨代码托管平台的开发活动与提交轨迹。
+- **[Codex_Review_Hook](https://github.com/xie480/Codex_Review_Hook)**：面向 Codex 的任务级代码审查插件，利用生命周期 Hook 保存任务前后的 Git 快照，并对复杂或高风险变更启动独立的只读审查。
 
 ### Skills
 
-- **[DailyIntelligence](https://github.com/xie480/DailyIntelligence)**：每日 AI 技术情报与热点项目追踪
-- **[Frontend-Component-Research](https://github.com/xie480/Frontend-Component-Research)**：前端跨组件库搜索与设计调研
-- **[bagu-drill](https://github.com/xie480/bagu-drill)**：面向中文技术面试的八股陪练
-- **[Codex-Memory-Sync](https://github.com/xie480/Codex-Memory-Sync)**：Codex、ChatGPT、Dots 记忆增量持久化
+- **[DailyIntelligence](https://github.com/xie480/DailyIntelligence)**：面向 GPT Dots 与 Hermes 的个人技术情报流程，筛选高价值 GitHub 项目及 AI、Agent 新闻，完成去重、核实与中文日报整理。
+- **[Frontend-Component-Research](https://github.com/xie480/Frontend-Component-Research)**：为 AI Coding Agent 提供跨组件库搜索与设计参考，帮助在实现前调研可复用组件、交互模式、动效及可访问性设计。
+- **[bagu-drill](https://github.com/xie480/bagu-drill)**：面向国内研发岗校招与社招的中文技术面试陪练 Skill，结合真实面经逐题提问、分析回答，并保存薄弱点与错题复练进度。
+- **[Codex-Memory-Sync](https://github.com/xie480/Codex-Memory-Sync)**：将 Codex 原始记忆增量备份至本机，并把 ChatGPT 与 Dots 的可访问记忆整理成结构化档案，支持按项目查询、导出与恢复预览。
 
 ### Blogs
 
-- **[astro-koharu](https://github.com/xie480/astro-koharu)**：二开博客网站框架
+- **[astro-koharu](https://github.com/xie480/astro-koharu)**：基于 Astro 的二次元风格博客主题二次开发版本，在原主题基础上增加私藏推荐、时间线等个性化功能，用于搭建个人博客。
 
 ### Others
 
-- **[Yilena-cpp-Tetris](https://github.com/xie480/Yilena-cpp-Tetris)**：C++ 俄罗斯方块小游戏
+- **[Yilena-cpp-Tetris](https://github.com/xie480/Yilena-cpp-Tetris)**：使用 C++ 实现的俄罗斯方块小游戏，包含完整游戏源码及配套美术资源，作为早期桌面游戏开发的课程实践。
 
 <!-- PROJECTS:END -->
 
