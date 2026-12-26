@@ -75,13 +75,26 @@ def main():
     args=parser.parse_args()
     categories=json.loads(CATALOG.read_text(encoding="utf-8"))
     entries={}
+    project_count=0
     sections=['## 作品集 · Projects']
     for category in categories:
         title=category["title"]
         sections.append(f"### {title}")
         links=[]
         bullets=[]
-        for name,desc in category["projects"]:
+        external_bullets=[]
+        for project in category["projects"]:
+            name,desc,*extra=project
+            project_count+=1
+            if extra:
+                meta=extra[0]
+                label=f"[{name}]({meta['url']})" if meta.get("url") else name
+                label+=meta.get("suffix","")
+                share=f"微信小程序分享码：`{meta['share_code']}`。" if meta.get("share_code") else ""
+                bullet=f"- **{label}**：{desc}{share}"
+                bullets.append(bullet)
+                external_bullets.append(bullet)
+                continue
             path=card_name(name)
             if path in entries:raise ValueError("Duplicate repository")
             rendered=render(name,desc,category["icon"])
@@ -90,8 +103,13 @@ def main():
             bullets.append(f"- **[{name}](https://github.com/{OWNER}/{name})**：{desc}")
             links.append(f'  <a href="https://github.com/{OWNER}/{name}"><img src="./assets/projects/{path}" width="400" alt="{escape(name)}：{escape(desc)}" /></a>')
         # Each linked image remains independently clickable. Natural wrapping makes the cards single-column on narrow screens.
-        sections.append('<p align="left">\n'+"\n".join(links)+'\n</p>' if args.cards else "\n".join(bullets))
-    if not entries:raise ValueError("Empty repository catalog")
+        if args.cards and links:
+            sections.append('<p align="left">\n'+"\n".join(links)+'\n</p>')
+            if external_bullets:
+                sections.append("\n".join(external_bullets))
+        else:
+            sections.append("\n".join(bullets))
+    if not project_count:raise ValueError("Empty project catalog")
     block=START+"\n\n"+"\n\n".join(sections)+"\n\n"+END
     original=README.read_text(encoding="utf-8")
     if START in original or END in original:
@@ -108,12 +126,12 @@ def main():
         if args.cards:
             for name,content in entries.items():
                 assert (ASSETS/name).read_text(encoding="utf-8")==content,name
-        print(f"{len(entries)} project entries, README and catalog consistent")
+        print(f"{project_count} project entries, README and catalog consistent")
         return
     if args.cards:
         for name,content in entries.items():
             (ASSETS/name).write_text(content,encoding="utf-8",newline="\n")
     README.write_text(updated,encoding="utf-8",newline="\n")
-    print(f"Rendered {len(entries)} project entries")
+    print(f"Rendered {project_count} project entries")
 
 if __name__=="__main__":main()
