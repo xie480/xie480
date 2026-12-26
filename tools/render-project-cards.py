@@ -87,10 +87,10 @@ def main():
             rendered=render(name,desc,category["icon"])
             ElementTree.fromstring(rendered)
             entries[path]=rendered
-            bullets.append(f"- **[{name}](https://github.com/{OWNER}/{name})**\n\n  {desc}")
+            bullets.append(f"- **[{name}](https://github.com/{OWNER}/{name})**：{desc}")
             links.append(f'  <a href="https://github.com/{OWNER}/{name}"><img src="./assets/projects/{path}" width="400" alt="{escape(name)}：{escape(desc)}" /></a>')
         # Each linked image remains independently clickable. Natural wrapping makes the cards single-column on narrow screens.
-        sections.append('<p align="left">\n'+"\n".join(links)+'\n</p>' if args.cards else "\n\n".join(bullets))
+        sections.append('<p align="left">\n'+"\n".join(links)+'\n</p>' if args.cards else "\n".join(bullets))
     if not entries:raise ValueError("Empty repository catalog")
     block=START+"\n\n"+"\n\n".join(sections)+"\n\n"+END
     original=README.read_text(encoding="utf-8")
