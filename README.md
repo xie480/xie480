@@ -31,11 +31,11 @@
 - **[MyOneCoupon](https://github.com/xie480/MyOneCoupon)**：采用 Spring Cloud 微服务架构的优惠券平台，涵盖优惠券创建、批量分发、领取、核销与结算等业务，关注高并发下的可靠性。
 - **[MyShortLink](https://github.com/xie480/MyShortLink)**：面向高并发场景的分布式短链接系统，提供短链生成、跳转、分组管理及访问统计，结合 Redis、消息队列和数据库分片处理业务。
 - **[Java-project-InformationManagementSystem](https://github.com/xie480/Java-project-InformationManagementSystem)**：一个基于 Java 的综合信息管理项目，包含学员、班级、教职工与部门管理，并实现权限控制、分页查询、数据统计和操作日志。
-- **[gz-high-school-admission-simulator](https://github.com/xie480/gz-high-school-admission-simulator)**：模拟广州中考公办高中录取流程的单机课堂项目，使用虚构样例展示考生、学校、志愿及录取结果，不接入真实报名系统。
+- **[gz-high-school-admission-simulator](https://github.com/xie480/gz-high-school-admission-simulator)**：模拟广州中考公办高中录取流程的单机课堂项目，展示考生、学校、志愿及录取结果。
 
 ### Desktop & Mobile Apps
 
-- **[Nyami](https://github.com/xie480/Nyami)**：专注 B 站音频内容的第三方播放器，提供音频播放、离线同步与 DSP 调音体验，支持 Android 和 Windows 桌面端。
+- **[Nyami](https://github.com/xie480/Nyami)**：专注 Bilibili 音频内容的第三方播放器，提供音频播放、离线同步与 DSP 调音体验，支持 Android 和 Windows 桌面端。
 
 ### Tools
 
@@ -52,11 +52,11 @@
 
 ### Blogs
 
-- **[astro-koharu](https://github.com/xie480/astro-koharu)**：基于 Astro 的二次元风格博客主题二次开发版本，在原主题基础上增加私藏推荐、时间线等个性化功能，用于搭建个人博客。
+- **[astro-koharu](https://github.com/xie480/astro-koharu)**：基于 Astro 的博客主题二次开发版本，在原主题基础上增加私藏推荐、时间线等个性化功能，用于搭建个人博客。
 
 ### Others
 
-- **[Yilena-cpp-Tetris](https://github.com/xie480/Yilena-cpp-Tetris)**：使用 C++ 实现的俄罗斯方块小游戏，包含完整游戏源码及配套美术资源，作为早期桌面游戏开发的课程实践。
+- **[Yilena-cpp-Tetris](https://github.com/xie480/Yilena-cpp-Tetris)**：使用 C++ 实现的俄罗斯方块小游戏，包含完整游戏源码及配套美术资源。
 
 <!-- PROJECTS:END -->
 
