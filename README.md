@@ -85,6 +85,8 @@
        width="100%" />
 </p>
 
+<p align="center"><sub>Generated with <a href="https://github.com/xie480/CommitScape">CommitScape</a>, a contribution visualizer I developed.</sub></p>
+
 <br />
 
 <p align="center">
