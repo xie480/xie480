@@ -58,6 +58,7 @@
 - **[Storage-Guardian](https://github.com/xie480/Storage-Guardian)**：面向 Windows 开发者与 AI Coding Agent 的智能存储管理工具，基于 NTFS USN 增量扫描和历史快照定位空间异常，支持垃圾识别、Git Worktree 管理、模型引用检查以及带持久化白名单与用户审批的安全清理。
 
 - **[VitaTrace](https://github.com/xie480/VitaTrace)**：面向 Dots 的个人健康记录与随访 Skill，通过自然对话建立加密健康档案，支持体检报告核对、症状追踪、定时健康问询及日、周、月健康趋势回顾。
+- **[ScaleAtlas](https://github.com/xie480/ScaleAtlas)**：面向 AI Coding Agent 的项目上下文与高并发设计 Skill，自动探查技术栈、中间件及部署配置，经用户确认建立项目画像，使设计、编码、测试与评审始终贴合实际业务场景、并发规模和资源约束。
 
 ### Blogs
 
