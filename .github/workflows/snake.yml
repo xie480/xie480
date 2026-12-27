@@ -29,7 +29,7 @@ jobs:
 
       # 2. Generate Multi-Source Snake
       - name: 🐍 Generate GitHub + Gitee Snake
-        uses: Zqzqsb/MultiSourceSnake@v1.0
+        uses: xie480/CommitScape@main
         with:
           GITHUB_USER: xie480
           GITEE_USER: Yilena
@@ -37,9 +37,9 @@ jobs:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
 
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-            dist/github-snake.gif
+            /github/workspace/dist/github-snake.svg
+            /github/workspace/dist/github-snake-dark.svg?palette=github-dark
+            /github/workspace/dist/github-snake.gif
 
       # 3. Publish generated files
       - name: 🚀 Publish Snake

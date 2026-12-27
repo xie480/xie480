@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Generate the last 365 days
-        uses: xie480/MultiSourceSnake@yilena/gitcode-yearly-snake
+        uses: xie480/CommitScape@main
         with:
           GITHUB_USER: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -45,7 +45,7 @@
 ### Tools
 
 - **[MemGuardian.Next](https://github.com/xie480/MemGuardian.Next)**：Windows 内存诊断与自适应回收工具，综合分析可用内存、系统 Commit 和分页活动，提供 WPF 可视化工作台与受控的 Working Set 回收。
-- **[MultiSourceSnake](https://github.com/xie480/MultiSourceSnake)**：将 GitHub、Gitee 等平台的贡献记录汇总为动态贪吃蛇动画，用于展示跨代码托管平台的开发活动与提交轨迹。
+- **[CommitScape](https://github.com/xie480/CommitScape)**：将 GitHub、Gitee、GitCode 等平台的贡献记录汇总为动态贪吃蛇动画，用于展示跨代码托管平台的开发活动与提交轨迹。
 - **[Codex_Review_Hook](https://github.com/xie480/Codex_Review_Hook)**：面向 Codex 的任务级代码审查插件，利用生命周期 Hook 保存任务前后的 Git 快照，并对复杂或高风险变更启动独立的只读审查。
 
 ### Skills
