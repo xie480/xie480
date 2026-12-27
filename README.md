@@ -50,6 +50,7 @@
 
 ### Skills
 
+- **[My-Codex-Marketplace](https://github.com/xie480/My-Codex-Marketplace)**：面向 Codex 的自建插件市场，集中分发开源 Skills 与 Hooks 插件，提供统一安装入口、版本锁定及更新管理。
 - **[DailyIntelligence](https://github.com/xie480/DailyIntelligence)**：面向 GPT Dots 与 Hermes 的个人技术情报流程，筛选高价值 GitHub 项目及 AI、Agent 新闻，完成去重、核实与中文日报整理。
 - **[Frontend-Component-Research](https://github.com/xie480/Frontend-Component-Research)**：为 AI Coding Agent 提供跨组件库搜索与设计参考，帮助在实现前调研可复用组件、交互模式、动效及可访问性设计。
 - **[bagu-drill](https://github.com/xie480/bagu-drill)**：面向国内研发岗校招与社招的中文技术面试陪练 Skill，结合真实面经逐题提问、分析回答，并保存薄弱点与错题复练进度。
