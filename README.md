@@ -60,7 +60,7 @@
 - **[VitaTrace](https://github.com/xie480/VitaTrace)**：面向 Dots 的个人健康记录与随访 Skill，通过自然对话建立加密健康档案，支持体检报告核对、症状追踪、定时健康问询及日、周、月健康趋势回顾。
 - **[ScaleAtlas](https://github.com/xie480/ScaleAtlas)**：面向 AI Coding Agent 的项目上下文与高并发设计 Skill，自动探查技术栈、中间件及部署配置，经用户确认建立项目画像，使设计、编码、测试与评审始终贴合实际业务场景、并发规模和资源约束。
 - **[ScaleProof](https://github.com/xie480/ScaleProof)**：面向 AI Coding Agent 的高并发验证 Skill，与 ScaleAtlas 共享项目画像和性能基线，提供分技术栈专项审查、并发正确性、性能、稳定性及前端性能测试。
-- **[Finora](https://github.com/xie480/Finora)**：面向 Dots 的本地优先个人理财助手，支持 Android 交易通知采集、Windows 加密增量同步、账单建档、智能分类和通俗消费洞察。
+- **[Finora](https://github.com/xie480/Finora)**：本地优先的智能个人理财助手，支持 Android 交易通知采集、Cloudflare 跨网加密同步、Windows 离线补传与加密账本，以及多账户建档、智能分类、消费洞察和预算管理。
 - **[EarnScout](https://github.com/xie480/EarnScout)**：面向 Dots 的副业机会发现 Skill，通过熟悉与陌生领域双轨探索、付费需求与市场证据核验、用户能力匹配和私有候选库，发现可行副业机会。
 
 ### Blogs
