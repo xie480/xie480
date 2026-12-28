@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 from dataclasses import dataclass
 import os
 from pathlib import Path
@@ -261,14 +262,114 @@ def refresh_cards(output_dir: Path, fetcher: Callable[[str], bytes] = fetch_http
     return results
 
 
+REPOSITORY_OWNER = 'xie480'
+REPOSITORY_OVERVIEW_TEMPLATE = Path(__file__).with_name('repository-overview.svg.template')
+
+
+def fetch_repository_page(page: int) -> tuple[list[dict], bool]:
+    query = urlencode({'type': 'owner', 'per_page': 100, 'page': page,
+                       'sort': 'full_name', 'direction': 'asc'})
+    request = Request(
+        f'https://api.github.com/users/{REPOSITORY_OWNER}/repos?{query}',
+        headers={'User-Agent': 'Yilena-Profile-Stats/1.0',
+                 'Accept': 'application/vnd.github+json',
+                 'X-GitHub-Api-Version': '2022-11-28'},
+    )
+    with urlopen(request, timeout=35) as response:
+        if response.status != 200:
+            raise ValueError(f'HTTP {response.status}')
+        if 'application/json' not in response.headers.get('Content-Type', '').lower():
+            raise ValueError('Repository response is not JSON')
+        raw = response.read(10_000_001)
+        if len(raw) > 10_000_000:
+            raise ValueError('Oversized repository response')
+        repos = json.loads(raw)
+        if not isinstance(repos, list):
+            raise ValueError('Expected a repository array')
+        has_next = any('rel="next"' in link for link in response.headers.get('Link', '').split(','))
+        return repos, has_next
+
+
+def repository_totals(fetcher=fetch_repository_page) -> tuple[int, int, int]:
+    # Count owned public repositories (including public forks) across all pages.
+    seen = set()
+    stars = forks = 0
+    for page in range(1, 1001):
+        repos, has_next = fetcher(page)
+        if not isinstance(repos, list) or len(repos) > 100 or (has_next and not repos):
+            raise ValueError('Invalid repository pagination')
+        for repo in repos:
+            if (not isinstance(repo, dict) or repo.get('private') is not False
+                    or not isinstance(repo.get('owner'), dict)
+                    or str(repo['owner'].get('login')).lower() != REPOSITORY_OWNER):
+                raise ValueError('Unexpected non-public or non-owned repository')
+            identifier = repo.get('id')
+            counts = (repo.get('stargazers_count'), repo.get('forks_count'))
+            if (type(identifier) is not int or identifier in seen or
+                    any(type(value) is not int or value < 0 for value in counts)):
+                raise ValueError('Invalid or repeated repository record')
+            seen.add(identifier)
+            stars += counts[0]
+            forks += counts[1]
+        if not has_next:
+            return len(seen), stars, forks
+    raise ValueError('Repository pagination did not terminate')
+
+
+def render_repository_overview(totals: tuple[int, int, int]) -> bytes:
+    repositories, stars, forks = totals
+    template = REPOSITORY_OVERVIEW_TEMPLATE.read_text(encoding='utf-8')
+    for key, value in (('repositories', repositories), ('stars', stars), ('forks', forks)):
+        if type(value) is not int or value < 0:
+            raise ValueError('Invalid repository total')
+        template = template.replace('{' + key + '}', str(value))
+    content = template.encode('utf-8')
+    root = ET.fromstring(content)
+    if root.tag != SVG + 'svg' or root.attrib.get('viewBox') != '0 0 900 176':
+        raise ValueError('Invalid repository overview SVG')
+    labels = ['PUBLIC REPOSITORIES', 'TOTAL STARS', 'TOTAL FORKS']
+    texts = [''.join(el.itertext()) for el in root.iter(SVG + 'text')]
+    for value, label in zip(totals, labels):
+        if label not in texts or texts[texts.index(label) + 1] != str(value):
+            raise ValueError('Repository overview SVG totals do not match')
+    return content
+
+
+def refresh_repository_overview(output_dir: Path, fetcher=fetch_repository_page) -> dict[str, str]:
+    target = output_dir / 'repository-overview.svg'
+    try:
+        if output_dir.is_symlink() or target.is_symlink():
+            raise ValueError('Refusing to replace a repository overview symlink')
+        output_dir.mkdir(parents=True, exist_ok=True)
+        totals = repository_totals(fetcher)
+        content = render_repository_overview(totals)
+        if target.exists() and target.read_bytes() == content:
+            status = 'unchanged'
+        else:
+            atomic_write(target, content)
+            status = 'updated'
+        return {'name': target.name, 'status': status,
+                'detail': f'{totals[0]} public repositories, {totals[1]} stars, {totals[2]} forks'}
+    except (OSError, ValueError, ET.ParseError, IndexError) as error:
+        return {'name': target.name, 'status': 'retained', 'detail': str(error)}
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output-dir', type=Path, default=Path('assets/stats'))
+    parser.add_argument('--repository-overview-only', action='store_true',
+                        help='Refresh only the public repository overview card')
     args = parser.parse_args()
-    results = refresh_cards(args.output_dir)
-    source_ok = any(item['status'] != 'retained' for item in results)
-    results.append(refresh_mobile_profile(args.output_dir))
-    results.extend(refresh_grids(args.output_dir))
+    overview = refresh_repository_overview(args.output_dir)
+    if args.repository_overview_only:
+        results = [overview]
+        source_ok = overview['status'] != 'retained'
+    else:
+        results = refresh_cards(args.output_dir)
+        results.append(overview)
+        source_ok = any(item['status'] != 'retained' for item in results)
+        results.append(refresh_mobile_profile(args.output_dir))
+        results.extend(refresh_grids(args.output_dir))
     lines = ['### Public profile statistics', '', '| Card | Result |', '| --- | --- |']
     for result in results:
         print(f"{result['name']}: {result['status']} — {result['detail']}")

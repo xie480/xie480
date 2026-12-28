@@ -6,6 +6,12 @@
 
 封面已原样使用用户提供的第二张黑发角色附件。计数器已改为用户指定的 rule34 配置（offset=0、scale=1.0），GitHub/Gitee 贪吃蛇和樱花 GIF 保留。Code & daydreams 已删除。
 
+## 仓库概览卡
+
+主页访问计数器与作品集之间展示一张 900 × 176 的仓库概览卡：公开仓库数、收到的 Stars、收到的 Forks。统计范围是 xie480 名下所有公开仓库（包括公开 Fork 仓库），通过 GitHub 官方 REST API 分页读取，三项使用同一口径。
+
+现有 **Profile statistics** 工作流每天北京时间 09:37 左右刷新，仍可通过 Actions 手动触发，无需新增 secret 或服务。仅单独刷新此卡：`python .github/scripts/refresh-stats.py --repository-overview-only`。生成前验证分页与字段，读取失败保留上一份已验证 SVG；没有变化则不提交。其它历史统计图仍保留在仓库，不恢复其 README 引用。
+
 ## 丰富统计：无需新增用户 secret
 
 页面已包含真实获取的 6 类统计：贡献趋势、连续贡献、仓库语言、提交语言、基础指标、北京时间提交时段。初始图是 2026-10-27 获取的服务输出；上传后打开 **Actions → Profile statistics → Run workflow** 可立即刷新，之后每日北京时间 09:37 左右执行（GitHub 定时可能延迟）。

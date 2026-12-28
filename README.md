@@ -14,6 +14,10 @@
   <img src="https://count.getloli.com/@Yilena-INFO?theme=rule34&amp;padding=1&amp;offset=0&amp;align=top&amp;scale=1.0&amp;pixelated=1&amp;darkmode=auto&amp;num=3194927054" alt="计数器" width="100%" />
 </p>
 
+<p align="center">
+  <img src="./assets/stats/repository-overview.svg" alt="GitHub public repositories, total stars and total forks" width="100%" />
+</p>
+
 <!-- PROJECTS:START -->
 
 ## 作品集 · Projects
