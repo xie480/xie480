@@ -2,8 +2,6 @@
   <img src="./assets/yilena-cover.png" alt="封面" width="100%" />
 </p>
 
-<p align="center"><strong>简体中文</strong> · <a href="./README.en.md">English</a></p>
-
 <p align="center">
   <a href="https://blog.yilena.cloud/" title="访问夢の終着駅个人博客"><img src="./assets/ui/blog-button.svg" alt="夢の終着駅 · Blog" width="264" height="68" /></a>
   &nbsp;
