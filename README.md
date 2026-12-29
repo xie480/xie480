@@ -58,6 +58,8 @@
 - **[DailyIntelligence](https://github.com/xie480/DailyIntelligence)**：面向 GPT Dots 与 Hermes 的个人技术情报流程，筛选高价值 GitHub 项目及 AI、Agent 新闻，完成去重、核实与中文日报整理。
 - **[Frontend-Component-Research](https://github.com/xie480/Frontend-Component-Research)**：为 AI Coding Agent 提供跨组件库搜索与设计参考，帮助在实现前调研可复用组件、交互模式、动效及可访问性设计。
 - **[bagu-drill](https://github.com/xie480/bagu-drill)**：面向国内研发岗校招与社招的中文技术面试陪练 Skill，结合真实面经逐题提问、分析回答，并保存薄弱点与错题复练进度。
+- **[InterviewPilot](https://github.com/xie480/InterviewPilot)**：面向中国大陆技术研发岗的面试备战 Skill，支持多场面试建档、证据化考点分析、动态备战计划、项目深挖、综合模拟及面后复盘，并联动 bagu-drill 和 AlgoDrill。
+- **[AlgoDrill](https://github.com/xie480/AlgoDrill)**：面向技术面试的 Java ACM 算法训练 Skill，覆盖 Hot 100、本机 JDK 真实判题、浏览器工作台、个性化选题、错题复练和与 InterviewPilot 联动。
 - **[Codex-Memory-Sync](https://github.com/xie480/Codex-Memory-Sync)**：将 Codex 原始记忆增量备份至本机，并把 ChatGPT 与 Dots 的可访问记忆整理成结构化档案，支持按项目查询、导出与恢复预览。
 - **[Storage-Guardian](https://github.com/xie480/Storage-Guardian)**：面向 Windows 开发者与 AI Coding Agent 的智能存储管理工具，基于 NTFS USN 增量扫描和历史快照定位空间异常，支持垃圾识别、Git Worktree 管理、模型引用检查以及带持久化白名单与用户审批的安全清理。
 
