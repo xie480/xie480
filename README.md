@@ -71,6 +71,9 @@
 - **[Finora](https://github.com/xie480/Finora)**：本地优先的智能个人理财助手，支持 Android 交易通知采集、Cloudflare 跨网加密同步、Windows 离线补传与加密账本，以及多账户建档、智能分类、消费洞察和预算管理。
 - **[EarnScout](https://github.com/xie480/EarnScout)**：面向 Dots 的副业机会发现 Skill，通过熟悉与陌生领域双轨探索、付费需求与市场证据核验、用户能力匹配和私有候选库，发现可行副业机会。
 
+- **[MeritLens](https://github.com/xie480/MeritLens)**：面向 AI Agent 的产品研究与购买推荐 Skill，主动发现同价位替代品，核对独立评测、负面反馈、生命周期及预算约束，并支持经授权复用购买画像与其他 Skills 的摘要。
+- **[AgoraMind](https://github.com/xie480/AgoraMind)**：面向技术学习者的前沿议题发现与思辨训练 Skill，以单 Agent 开展证据核验、双向质疑与讨论复盘，并经授权积累观点版本和个人技术学习画像。
+
 ### Blogs
 
 - **[astro-koharu](https://github.com/xie480/astro-koharu)**：基于 Astro 的博客主题二次开发版本，在原主题基础上增加私藏推荐、时间线等个性化功能，用于搭建个人博客。
