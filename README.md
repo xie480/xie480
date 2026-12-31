@@ -74,6 +74,8 @@
 - **[MeritLens](https://github.com/xie480/MeritLens)**：面向 AI Agent 的产品研究与购买推荐 Skill，主动发现同价位替代品，核对独立评测、负面反馈、生命周期及预算约束，并支持经授权复用购买画像与其他 Skills 的摘要。
 - **[AgoraMind](https://github.com/xie480/AgoraMind)**：面向技术学习者的前沿议题发现与思辨训练 Skill，以单 Agent 开展证据核验、双向质疑与讨论复盘，并经授权积累观点版本和个人技术学习画像。
 
+- **[VoxBridge](https://github.com/xie480/VoxBridge)**：基于 VoxCPM2 CUDA 的本机语音合成 Skill，提供授权音色管理、单句与多角色批量配音、单段重生成、音频拼接及字幕时间轴，通过 CLI 与 JSON 接入其他 Agent Skills。
+
 ### Blogs
 
 - **[astro-koharu](https://github.com/xie480/astro-koharu)**：基于 Astro 的博客主题二次开发版本，在原主题基础上增加私藏推荐、时间线等个性化功能，用于搭建个人博客。
