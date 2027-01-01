@@ -76,10 +76,6 @@
 
 - **[VoxBridge](https://github.com/xie480/VoxBridge)**：基于 VoxCPM2 CUDA 的本机语音合成 Skill，提供授权音色管理、单句与多角色批量配音、单段重生成、音频拼接及字幕时间轴，通过 CLI 与 JSON 接入其他 Agent Skills。
 
-### Blogs
-
-- **[astro-koharu](https://github.com/xie480/astro-koharu)**：基于 Astro 的博客主题二次开发版本，在原主题基础上增加私藏推荐、时间线等个性化功能，用于搭建个人博客。
-
 ### Others
 
 - **[Yilena-cpp-Tetris](https://github.com/xie480/Yilena-cpp-Tetris)**：使用 C++ 实现的俄罗斯方块小游戏，包含完整游戏源码及配套美术资源。
