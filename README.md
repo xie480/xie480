@@ -75,6 +75,8 @@
 - **[AgoraMind](https://github.com/xie480/AgoraMind)**：面向技术学习者的前沿议题发现与思辨训练 Skill，以单 Agent 开展证据核验、双向质疑与讨论复盘，并经授权积累观点版本和个人技术学习画像。
 
 - **[VoxBridge](https://github.com/xie480/VoxBridge)**：基于 VoxCPM2 CUDA 的本机语音合成 Skill，提供授权音色管理、单句与多角色批量配音、单段重生成、音频拼接及字幕时间轴，通过 CLI 与 JSON 接入其他 Agent Skills。
+- **[MangaLetter](https://github.com/xie480/MangaLetter)**：面向漫画与小剧场创作的本地嵌字 Skill，支持横竖排文字、气泡自动布局、主体避让、局部编辑与手机预览，导出独立图层及成品而不改动原图。
+- **[CreatorPulse](https://github.com/xie480/CreatorPulse)**：面向抖音创作者的运营分析 Skill，基于授权采集的账号与作品快照，提供阶段表现分析、异常提醒、日周月报及选题与投稿时段建议。
 
 ### Others
 
